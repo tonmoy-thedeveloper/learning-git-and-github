@@ -1,2 +1,2 @@
-// this is our custom js file
-console.log("custom js file loaded");
+// slider is here
+alert("slider is here mother fucker");
