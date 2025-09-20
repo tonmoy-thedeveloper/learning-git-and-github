@@ -1,1 +1,2 @@
-console.log("inc/slider.js loaded");
+// this is our custom js file
+console.log("custom js file loaded");
