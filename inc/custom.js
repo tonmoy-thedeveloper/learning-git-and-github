@@ -1,1 +1,2 @@
-console.log("inc/slider.js loaded");
+// slider is here
+alert("slider is here mother fucker");
